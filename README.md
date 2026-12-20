@@ -21,7 +21,7 @@
   <a href="https://github.com/0xfeedface1993/cherry-utility-mac/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/0xfeedface1993/cherry-utility-mac?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=D3123F"></a>
   <img alt="macOS 15+" src="https://img.shields.io/badge/macOS-15%2B-black?logo=apple">
   <img alt="Swift 6" src="https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white">
-  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <a href="LICENSE"><img alt="MITNC-1.0 License" src="https://img.shields.io/badge/license-MITNC--1.0-red"></a>
 </p>
 
 <picture>
@@ -123,7 +123,7 @@ cd Packages/CherryKit && swift test
 
 本项目是独立开发的非官方工具，与 CHERRY 无关联，也不代表 CHERRY。CHERRY 及相关产品名称是其各自所有者的商标。写入配置和刷写固件都存在风险，请在了解后果的前提下使用。
 
-代码以 [MIT 许可证](LICENSE) 发布。
+代码以 [MITNC-1.0 许可证](LICENSE) 发布。
 
 ---
 
@@ -139,4 +139,4 @@ cd Packages/CherryKit && swift test
 - Verified on the MX PIXIU 75; the other keyboards and 2.4 GHz receivers in the official driver's device table (60 PIDs in total) are supported based on the driver's data but not yet tested on hardware.
 - Requires macOS 15 or later (Apple silicon and Intel). Signed with Developer ID, notarized, with Sparkle auto-updates.
 
-Download it from the [website](https://odeployer.online/cherry-utility/). The UI and documentation are in Simplified Chinese; the command-line tool accepts English effect names (`Breathing`, `Wave`, …) and the MCP tools use English parameter names. Build instructions are in [Docs/dev/building.md](Docs/dev/building.md). Licensed under the [MIT License](LICENSE). Not affiliated with CHERRY.
+Download it from the [website](https://odeployer.online/cherry-utility/). The UI and documentation are in Simplified Chinese; the command-line tool accepts English effect names (`Breathing`, `Wave`, …) and the MCP tools use English parameter names. Build instructions are in [Docs/dev/building.md](Docs/dev/building.md). Licensed under the [MITNC-1.0 License](LICENSE). Not affiliated with CHERRY.
